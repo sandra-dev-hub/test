@@ -1,0 +1,65 @@
+/* Style appliqué à tout le corps de la page */
+body {
+    font-family: Arial, sans-serif; /* Définit la police de caractères */
+    background-color: #f4f4f9;    /* Couleur de fond gris clair */
+    display: flex;                /* Utilise Flexbox pour le centrage */
+    justify-content: center;      /* Centre horizontalement */
+    align-items: center;          /* Centre verticalement */
+    height: 100vh;               /* Prend toute la hauteur de l'écran */
+    margin: 0;                    /* Supprime les marges par défaut */
+}
+
+/* Style de la boîte du formulaire */
+.form-container {
+    background: white;            /* Fond blanc pour le formulaire */
+    padding: 2rem;                /* Espace intérieur de 32px */
+    border-radius: 8px;           /* Arrondit les coins */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Ajoute une ombre légère */
+    width: 350px;                 /* Fixe la largeur du formulaire */
+}
+
+/* Style du titre H2 */
+h2 {
+    text-align: center;           /* Centre le texte du titre */
+    color: #333;                  /* Couleur gris foncé */
+    margin-bottom: 1.5rem;        /* Espace sous le titre */
+}
+
+/* Style des groupes de champs (label + input) */
+.form-group {
+    margin-bottom: 1rem;          /* Espacement entre chaque champ */
+}
+
+/* Style des étiquettes (labels) */
+label {
+    display: block;               /* Force le label à être au-dessus de l'input */
+    margin-bottom: 5px;           /* Petit espace au-dessus de l'input */
+    color: #666;                  /* Couleur gris moyen */
+}
+
+/* Style des champs de saisie (inputs) */
+input {
+    width: 100%;                  /* Prend toute la largeur disponible */
+    padding: 10px;                /* Espace intérieur pour le texte */
+    border: 1px solid #ccc;       /* Bordure fine grise */
+    border-radius: 4px;           /* Coins légèrement arrondis */
+    box-sizing: border-box;       /* Inclut le padding dans la largeur totale */
+}
+
+/* Style du bouton de validation */
+.btn-submit {
+    width: 100%;                  /* Bouton large */
+    padding: 10px;                /* Hauteur du bouton */
+    background-color: #007bff;    /* Couleur bleue */
+    color: white;                 /* Texte en blanc */
+    border: none;                 /* Supprime la bordure par défaut */
+    border-radius: 4px;           /* Coins arrondis */
+    cursor: pointer;              /* Change le curseur en main au survol */
+    font-size: 16px;              /* Taille du texte */
+    margin-top: 10px;             /* Espace au-dessus du bouton */
+}
+
+/* Effet au passage de la souris sur le bouton */
+.btn-submit:hover {
+    background-color: #0056b3;    /* Bleu plus foncé au survol */
+}
